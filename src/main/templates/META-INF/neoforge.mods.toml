@@ -2,7 +2,7 @@ modLoader="javafml"
 
 loaderVersion="[2,]"
 
-license="MIT"
+license="${mod_license}"
 
 issueTrackerURL="https://discord.gg/WsuFsGSegD"
 
